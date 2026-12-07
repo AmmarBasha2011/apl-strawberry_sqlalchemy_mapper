@@ -1,0 +1,20 @@
+{
+  "name": "strawberry_sqlalchemy_mapper",
+  "package": "strawberry-sqlalchemy-mapper",
+  "version": "1.0.0",
+  "title": "مكتبة strawberry_sqlalchemy_mapper — مكتبة strawberry_sqlalchemy_mapper للغة APL للغة APL",
+  "description": "مكتبة strawberry_sqlalchemy_mapper للغة APL. كلمات عربية للغة APL تلف حزمة strawberry_sqlalchemy_mapper.",
+  "entry": "strawberry_sqlalchemy_mapper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "strawberry-sqlalchemy-mapper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "strawberry_sqlalchemy_mapper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-strawberry_sqlalchemy_mapper"
+}
