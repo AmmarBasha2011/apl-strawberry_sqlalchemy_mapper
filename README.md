@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة strawberry_sqlalchemy_mapper للغة APL
 
 مكتبة strawberry_sqlalchemy_mapper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `strawberry_sqlalchemy_mapper`.
